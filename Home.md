@@ -8,5 +8,5 @@
 ## How do I run the launcher?
 **For now, the launcher is still under development. The launcher is still functional, but is not compiled.**
 
-## Who made the launcher
+## Who made the launcher?
 **With some credit to the original author "Nate98", we had edited it to work with our servers.**
