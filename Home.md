@@ -9,4 +9,4 @@
 **For now, the launcher is still under development. The launcher is still functional, but is not compiled.**
 
 ## Who made the launcher?
-**With some credit to the original author "Nate98", we had edited it to work with our servers.**
+**With some credit to the original author "Nate97", we had edited it to work with our servers.**
