@@ -1,0 +1,1 @@
+**Copyright 2018 ToonClash Online. All Rights Reserved.**
